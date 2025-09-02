@@ -1,7 +1,49 @@
-# Getting Started with Create React App
+## 🍽️ Quick Bite
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Quick Bite is a modern food ordering application that makes it fast and simple for users to browse restaurants, explore menus, and place orders seamlessly. Designed with an intuitive UI and smooth experience, it brings delicious meals to your fingertips.
 
+## ✨ Features
+
+🏪 Restaurant Listings – Browse a variety of restaurants with cuisines to choose from.
+
+📜 Menu Display – View dishes with descriptions, prices, and images.
+
+🛒 Cart Management – Add, update, or remove items from your order.
+
+💳 Order & Checkout – Place orders with secure and simple checkout.
+
+📱 Responsive UI – Works smoothly across desktop and mobile.
+
+## 🛠️ Tech Stack
+
+Frontend: React, CSS
+
+APIs: REST APIs for menus, restaurants, and orders
+
+
+## 🎯 Learning Goals
+
+Implement cart and checkout flows in an e-commerce style app.
+
+Practice basics of React.
+
+
+## ⚡ Getting Started
+
+Clone this repo and run the app locally:
+```
+// Clone the repository
+git clone https://github.com/your-username/quick-bite.git
+
+// Navigate to the project folder
+cd quick-bite
+
+// Install dependencies
+npm install
+
+// Start the development server
+npm run dev
+```
 ## Available Scripts
 
 In the project directory, you can run:
